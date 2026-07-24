@@ -1,0 +1,210 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#ffd6e8,#ffeef6,#fff8fb);
+    min-height:100vh;
+    padding:40px;
+}
+
+/* ---------- Title ---------- */
+
+h1{
+    text-align:center;
+    color:#c2185b;
+    font-size:48px;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    text-align:center;
+    color:#777;
+    margin-bottom:60px;
+}
+
+/* ---------- Products ---------- */
+
+#product-list{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:30px;
+}
+
+/* ---------- Card ---------- */
+
+.card{
+    width:270px;
+    min-height:560px;
+    background:#fff;
+    border-radius:25px;
+    padding:25px;
+    text-align:center;
+    box-shadow:0 12px 30px rgba(255,105,180,.18);
+    transition:.3s;
+    position:relative;
+
+    display:flex;
+    flex-direction:column;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+/* ---------- Badge ---------- */
+
+.badge{
+    position:absolute;
+    top:15px;
+    left:15px;
+
+    background:#ff4f94;
+    color:#fff;
+
+    padding:6px 14px;
+
+    border-radius:20px;
+
+    font-size:12px;
+    font-weight:600;
+}
+
+/* ---------- Product Image ---------- */
+
+.product-img{
+    width:140px;
+    height:140px;
+    object-fit:contain;
+    display:block;
+    margin:35px auto 20px;
+}
+
+/* ---------- Product Name ---------- */
+
+.card h3{
+    color:#c2185b;
+    font-size:28px;
+    margin-bottom:10px;
+
+    min-height:68px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* ---------- Description ---------- */
+
+.desc{
+    color:#777;
+    font-size:15px;
+    font-weight:400;
+
+    min-height:48px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    margin-bottom:10px;
+}
+
+/* ---------- Rating ---------- */
+
+.rating{
+    color:#ffbf00;
+    font-size:18px;
+    margin-bottom:10px;
+}
+
+/* ---------- Price ---------- */
+
+.price{
+    color:#444;
+    font-size:28px;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+/* ---------- Buttons ---------- */
+
+.buttons{
+    margin-top:auto;
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+button{
+    border:none;
+    border-radius:30px;
+    padding:14px;
+    cursor:pointer;
+    color:white;
+    font-size:16px;
+    font-weight:600;
+    transition:.3s;
+}
+
+button:hover{
+    transform:translateY(-3px);
+}
+
+.view-btn{
+    background:#ff9bc7;
+}
+
+.view-btn:hover{
+    background:#ff86bb;
+}
+
+.add-btn{
+    background:linear-gradient(to right,#ff5fa2,#ff84be);
+}
+
+.add-btn:hover{
+    background:linear-gradient(to right,#ff4f94,#ff6db2);
+}
+
+/* ---------- Shopping Cart ---------- */
+
+hr{
+    margin:60px 0;
+    border:none;
+    height:2px;
+    background:#ffc5de;
+}
+
+h2{
+    text-align:center;
+    color:#c2185b;
+    font-size:38px;
+    margin-bottom:25px;
+}
+
+#cart-message{
+    max-width:650px;
+    margin:auto;
+    background:#fff;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(255,105,180,.15);
+    color:#555;
+    font-size:18px;
+}
+
+.cart-item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:12px 0;
+    border-bottom:1px solid #eee;
+}
